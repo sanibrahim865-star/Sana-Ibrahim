@@ -1,0 +1,5 @@
+FASO LIVRES — prototype PWA en vrai code.
+Cette maquette contient une bibliothèque de démonstration, une recherche, des filtres, un calculateur indicatif de commission 25/75, un réglage de taille de texte, un mode sombre et un cache de l'interface.
+Les titres sont fictifs. Aucun paiement, compte, vente, upload, vérification d'identité, assistant IA, protection anticopie ou téléchargement de livre n'est opérationnel.
+Pour installer : héberger les fichiers sur une adresse HTTPS, ouvrir cette adresse dans Chrome Android puis menu ⋮ > Installer l'application / Ajouter à l'écran d'accueil. Sur iPhone : Safari > Partager > Sur l'écran d'accueil.
+Le service worker exige HTTPS ou localhost. Ce ZIP n'est pas encore publié ni un APK/AAB. Une vraie plateforme commerciale demandera un serveur sécurisé, paiements, droits d'auteur, modération, confidentialité et tests.
